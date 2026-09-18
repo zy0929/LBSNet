@@ -1,0 +1,20 @@
+model:
+  name: "TCNet"
+  layers: 3
+  kernel_s: 10
+  filt: 10
+  dropout: 0.2
+  F1: 8
+  D: 2
+  kernLength: 64
+  dropout_eeg: 0.1
+  dropoutType: "Dropout"
+
+train:
+  epochs: 100
+  batch_size: 128
+  lr: 0.001
+  seed: 42
+  norm: Z_Score
+  optimizer: "adam"
+  weight_decay: 0.0001

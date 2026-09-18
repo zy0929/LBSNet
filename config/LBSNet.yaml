@@ -1,0 +1,26 @@
+model:
+  name: "LBSNet"
+  attention_hidden: 5
+  time_temperature: 0.2
+  window_seconds: 0.5
+  temperature: 0.2
+  dropout: 0.5
+  hidden_dims: [32, 16]
+
+  dataset_params:
+    SADT:
+      n_features: 2
+      n_prototypes: 4
+
+    SEED_VIG:
+      n_features: 4
+      n_prototypes: 2
+
+train:
+  epochs: 100
+  batch_size: 128
+  lr: 0.001
+  seed: 42
+  norm: Z_Score
+  optimizer: "adam"
+  weight_decay: 0.0001
